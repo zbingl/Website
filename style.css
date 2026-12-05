@@ -1,6 +1,6 @@
 /* Base styles */
 body {
-  background-color: #333;
+  background-color: #06090f;
   color: #fff;
   margin: 0 auto; /* center content */
   max-width: 700px; /* optional max width for large screens */
@@ -34,7 +34,7 @@ h2 {
 }
 
 h3 {
-  color: #8d9be0;
+  color: #85a2dd;
   text-align: left;
 }
 
@@ -43,7 +43,7 @@ p, ul {
 }
 
 a {
-  color: hotpink;
+  color: rgb(255, 105, 105);
   font-weight: bold;
 }
 
@@ -118,7 +118,7 @@ button {
 
 .computerButton {
   text-align: left;
-  background-color: #333;
+  background-color: #06090f;
   color: white;
   max-width: 700px;
 }
